@@ -13,9 +13,9 @@ const promptText = ref('Wimpy Studio のワークロードとカスタムタイ�
 const replies = ref([
   'Wimilot だよ！Wimpy Studio では W# でコードを書きつつ、WMPF などでカスタムタイトルバーを試せるよ。'
 ])
-const docText = ref('Wimpy Word 文書
+const docText = ref(`Wimpy Word 文書
 
-ここはブラウザ上の仮想体験ドキュメントです。')
+ここはブラウザ上の仮想体験ドキュメントです。`)
 const slideIndex = ref(0)
 const slides = [
   { title: 'Slide 1: Wimpy OS Experience', body: 'Wimpy: / Wimpy:\Wimpy\SystemWimpy' },
